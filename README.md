@@ -339,15 +339,6 @@ pipwin install pyaudio
 
 ---
 
-## 👨‍💻 المطور
-
-تم التطوير بواسطة نظام Claude AI
-
-📧 البريد الإلكتروني: your.email@example.com
-🌐 الموقع: https://yourwebsite.com
-💼 LinkedIn: https://linkedin.com/in/yourprofile
-
----
 
 ## 🙏 شكر وتقدير
 
